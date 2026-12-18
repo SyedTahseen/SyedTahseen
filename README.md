@@ -16,8 +16,6 @@ I'm Syed Tahseen, a developer from Kahror Pakka, Punjab.<br/>
 I work across web development, Android, IoT, and AI, building open-source apps and tools like VPNs, privacy utilities, and LSPosed modules.<br/>
 Minimal design, clean code, things that actually run.
 
-<sub>● CURRENTLY BUILDING: Android VPN apps, Telegram bots, and plugins</sub>
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 <h3><code>02</code> SELECTED WORK</h3>
