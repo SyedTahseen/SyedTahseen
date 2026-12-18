@@ -1,24 +1,64 @@
-<h2 align="center">Hi, It's Tahseen</h2>
-<h3 align="center">Trying to Explore GitHub</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **brandtrolly.com**
+<img src="./assets/header.svg" alt="Syed Tahseen" width="100%"/>
 
-- 🌱 I’m currently learning **Web Development, Python**
+<br/>
 
-- 👨‍💻 All of my projects are available at [stahseen.me](stahseen.me)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/xwvux)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:itxtahseen@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=SyedTahseen&label=VIEWS&color=D71921&style=flat-square)
 
-- 📫 How to reach me **itxtahseen@gmail.com**
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-- 📄 Know about my experiences [stahseen.me/resume](stahseen.me/resume)
+<h3><code>01</code> ABOUT</h3>
 
-<h3 align="left">Find me:</h3>
-<p align="left">
-<a href="https://fb.com/itahseen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="itahseen" height="30" width="40" /></a>
-<a href="https://instagram.com/x.tahseen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="x.tahseen" height="30" width="40" /></a>
-<a href="https://snapchat.com/add/x.tahseen" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/snapchat.svg" alt="x.tahseen" height="30" width="40" /></a>
-</p>
+I'm Syed Tahseen, a developer from Kahror Pakka, Punjab.<br/>
+I work across web development, Android, IoT, and AI, building open-source apps and tools like VPNs, privacy utilities, and LSPosed modules.<br/>
+Minimal design, clean code, things that actually run.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<sub>● CURRENTLY BUILDING: Android VPN apps, Telegram bots, and plugins</sub>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=syedtahseen&show_icons=true&locale=en&layout=compact" alt="syedtahseen" /></p>
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<h3><code>02</code> SELECTED WORK</h3>
+
+[![Cease](https://github-readme-stats.vercel.app/api/pin/?username=SyedTahseen&repo=Cease&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=D71921)](https://github.com/SyedTahseen/Cease)
+[![Nothing-VPN](https://github-readme-stats.vercel.app/api/pin/?username=SyedTahseen&repo=Nothing-VPN&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=D71921)](https://github.com/SyedTahseen/Nothing-VPN)
+[![GeoHook](https://github-readme-stats.vercel.app/api/pin/?username=SyedTahseen&repo=GeoHook&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=D71921)](https://github.com/SyedTahseen/GeoHook)
+[![Zorken](https://github-readme-stats.vercel.app/api/pin/?username=SyedTahseen&repo=Zorken&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=D71921)](https://github.com/SyedTahseen/Zorken)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<h3><code>03</code> STACK</h3>
+
+![Kotlin](https://img.shields.io/badge/KOTLIN-000000?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-000000?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/ANDROID-000000?style=flat-square&logo=android&logoColor=white)
+![LSPosed](https://img.shields.io/badge/LSPOSED-000000?style=flat-square&logo=android&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-000000?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-000000?style=flat-square&logo=docker&logoColor=white)
+![Actions](https://img.shields.io/badge/ACTIONS-000000?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-000000?style=flat-square&logo=linux&logoColor=white)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<h3><code>04</code> LANGUAGES</h3>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedTahseen&layout=compact&langs_count=6&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA" alt="Most used languages"/>
+
+<br/><br/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<h3><code>05</code> CONTACT</h3>
+
+Open to collaborations and new projects.<br/>
+Message me on <a href="https://t.me/xwvux">Telegram</a> or <a href="mailto:itxtahseen@gmail.com">email</a>.
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<sub>Made with &lt;3</sub>
+
+</div>
